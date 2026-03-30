@@ -1,0 +1,4810 @@
+{
+  "AP_Arming_Copter": {
+    "calls": [
+      "AP_Logger",
+      "RangeFinder",
+      "AP::PerfInfo",
+      "AC_WPNav",
+      "AP_Arming",
+      "AC_AttitudeControl",
+      "AP_OAPathPlanner",
+      "AP_Mission",
+      "AP_Motors",
+      "AC_Fence",
+      "AP_GPS",
+      "AP_Winch",
+      "RC_Channels",
+      "AP_AHRS",
+      "AP_SmartRTL",
+      "Copter",
+      "ModeAutoTune",
+      "AP_Notify",
+      "AP_InertialNav",
+      "AP",
+      "AC_PosControl",
+      "Compass",
+      "AP_Proximity",
+      "AP_HAL",
+      "ModeRTL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "POS",
+      "ARM",
+      "MODE",
+      "TERR",
+      "MULT",
+      "ATT",
+      "BAT"
+    ]
+  },
+  "Copter": {
+    "calls": [
+      "AP_Terrain",
+      "AP_AHRS_View",
+      "Mode::_TakeOff",
+      "AP_Logger",
+      "AP_RSSI",
+      "AP::PerfInfo",
+      "RangeFinder",
+      "AP_HAL::PWMSource",
+      "AP_Beacon",
+      "AC_AttitudeControl",
+      "AP_Arming",
+      "AP_Arming_Copter",
+      "AP_Parachute",
+      "AP_InternalError",
+      "AP_Scripting",
+      "StorageManager",
+      "AP_RPM",
+      "AP_MotorsMulticopter",
+      "AP_OAPathPlanner",
+      "AP_ADSB",
+      "AP_Vehicle",
+      "AP_Mission",
+      "ByteBuffer",
+      "AP_Motors",
+      "RC_Channel",
+      "AP_Gripper",
+      "AC_Fence",
+      "AP_ExpandingArrayGeneric",
+      "AP_Camera",
+      "QuaternionT",
+      "AP_GPS",
+      "AP_VisualOdom",
+      "GCS",
+      "AP_Winch",
+      "AP_OSD",
+      "AP_OpticalFlow",
+      "Compass_PerMotor",
+      "RC_Channels",
+      "AP_BattMonitor",
+      "HarmonicNotchFilter",
+      "AP_AHRS",
+      "AP_ESC_Telem",
+      "SRV_Channels",
+      "AP_Baro",
+      "AP_ParamT",
+      "AP_Mount",
+      "Mode",
+      "AP_SmartRTL",
+      "GCS_MAVLINK",
+      "LowPassFilter",
+      "AP_InertialSensor",
+      "AP_Stats",
+      "AC_Circle",
+      "AP_Relay",
+      "Copter::SurfaceTracking",
+      "AP_Notify",
+      "AP_InertialNav",
+      "AP",
+      "AC_PosControl",
+      "AP_BoardConfig",
+      "Compass",
+      "AP_VideoTX",
+      "AP_Proximity",
+      "AP_HAL",
+      "ModeGuided",
+      "AP_CANManager",
+      "ExpectDelay",
+      "AP_Param",
+      "AP_LandingGear"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "MODE",
+      "POS",
+      "TERR",
+      "PM",
+      "BAT",
+      "EV",
+      "PL",
+      "RATE",
+      "VER",
+      "GPS",
+      "ATT",
+      "SIM"
+    ]
+  },
+  "AP_MotorsMulticopter": {
+    "calls": [
+      "AP",
+      "AP_BattMonitor",
+      "AP_Logger",
+      "AP_Motors",
+      "SRV_Channels",
+      "AP_ParamT",
+      "DerivativeFilter",
+      "AP_HAL",
+      "LowPassFilter",
+      "AP_HAL::Util",
+      "Thrust_Linearization",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM"
+    ]
+  },
+  "AP_MotorsTailsitter": {
+    "calls": [
+      "AP_MotorsMulticopter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_AttitudeControl": {
+    "calls": [
+      "AP",
+      "AP_AHRS_View",
+      "AP_Logger",
+      "AP::PerfInfo",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "QuaternionT",
+      "AC_PID",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "CTRL"
+    ]
+  },
+  "AP_Vehicle": {
+    "calls": [
+      "AP_Airspeed",
+      "AP_Logger",
+      "AP_KDECAN",
+      "AC_PolyFence_loader",
+      "AP_Arming",
+      "AP_AIS",
+      "AP_RPM",
+      "AP_IOMCU",
+      "AP_EFI",
+      "AP_Networking",
+      "AP_SmartAudio",
+      "AP_SerialManager",
+      "AP_Tramp",
+      "AP_VisualOdom",
+      "GCS",
+      "AP_Filters",
+      "AP_MSP",
+      "AP_RunCam",
+      "AP_OSD",
+      "AP_CustomRotations",
+      "AP_Scheduler",
+      "AP_NMEA_Output",
+      "AP_ESC_Telem",
+      "AP_GyroFFT",
+      "SRV_Channels",
+      "LowPassFilter",
+      "AP_Notify",
+      "AP",
+      "AP_BoardConfig",
+      "AP_ExternalAHRS",
+      "AP_TemperatureSensor",
+      "AP_VideoTX",
+      "AP_HAL",
+      "AP_Generator",
+      "AP_Hott_Telem",
+      "AP_InertialSensor::HarmonicNotch",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MODE"
+    ]
+  },
+  "void Functor": {
+    "calls": [
+      "AP_DroneCAN",
+      "AP_Logger",
+      "AP_ExternalAHRS_InertialLabs",
+      "AP_HAL::Device",
+      "AP_Mount_Backend",
+      "AP_ExternalAHRS_MicroStrain7",
+      "AP_ExternalAHRS_VectorNav",
+      "AP_Networking",
+      "AP_ExternalAHRS_MicroStrain5",
+      "AP_OSD",
+      "CANSensor",
+      "ChibiOS::RCOutput",
+      "AP_AHRS",
+      "AP_RangeFinder_LightWareI2C",
+      "AP_PiccoloCAN",
+      "AP_GyroFFT",
+      "Copter",
+      "GCS_MAVLINK",
+      "AP_InertialSensor",
+      "Compass",
+      "AP_Hott_Telem"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "GCS": {
+    "calls": [
+      "AP_Scheduler",
+      "AP_BattMonitor",
+      "AP_Airspeed",
+      "Compass",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_Baro",
+      "GCS_MAVLINK",
+      "AC_Fence",
+      "AP_InertialSensor",
+      "MissionItemProtocol",
+      "AP_Arming",
+      "AP_GPS",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "GCS_Copter": {
+    "calls": [
+      "GCS_MAVLINK",
+      "RangeFinder",
+      "AP_Proximity"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MULT"
+    ]
+  },
+  "GCS_MAVLINK": {
+    "calls": [
+      "AP_Airspeed",
+      "MAVLink_routing",
+      "AP_Logger",
+      "RangeFinder",
+      "AP_RSSI",
+      "AP_AccelCal",
+      "DefaultIntervalsFromFiles",
+      "AP_Rally",
+      "AP_Arming",
+      "AP_ServoRelayEvents",
+      "AP_HAL::Device",
+      "AP_InternalError",
+      "AP_Scripting",
+      "AP_RPM",
+      "AP_AIS",
+      "AP_EFI",
+      "AP_RTC",
+      "AP_ADSB",
+      "AP_AdvancedFailsafe",
+      "AP_SerialManager",
+      "AP_Mission",
+      "ByteBuffer",
+      "RC_Channel",
+      "WithSemaphore",
+      "MissionItemProtocol",
+      "AP_Gripper",
+      "AP_Camera",
+      "AC_Fence",
+      "QuaternionT",
+      "AP_GPS",
+      "AP_VisualOdom",
+      "GCS",
+      "AP_RangeFinder_Backend",
+      "AP_Filesystem",
+      "AP_HAL::UARTDriver",
+      "RC_Channels",
+      "AP_Scheduler",
+      "AP_BattMonitor",
+      "AP_ESC_Telem",
+      "AP_AHRS",
+      "SRV_Channels",
+      "AP_Baro",
+      "AP_ParamT",
+      "AP_Mount",
+      "GCS_MAVLINK_InProgress",
+      "AP_InertialSensor",
+      "AP",
+      "AC_Sprayer",
+      "Compass",
+      "JitterCorrection",
+      "AP_HAL",
+      "AP_Proximity",
+      "AP_Generator",
+      "AP_CANManager",
+      "AP_HAL::Util",
+      "ExpectDelay",
+      "ChibiOS::Semaphore",
+      "AP_Param",
+      "AP_LandingGear"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "ARM",
+      "PL",
+      "MAV",
+      "MAG"
+    ]
+  },
+  "GCS_MAVLINK_Copter": {
+    "calls": [
+      "ModeAuto",
+      "AP_Terrain",
+      "AP_ADSB",
+      "AP_Airspeed",
+      "AP_AHRS",
+      "AP_Mission",
+      "GCS_MAVLINK",
+      "Copter",
+      "AP_Arming_Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ParametersG2": {
+    "calls": [
+      "AP_SmartRTL",
+      "RC_Channel",
+      "AP_Param",
+      "AP_Scripting"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "RC_Channel_Copter": {
+    "calls": [
+      "AP",
+      "RC_Channels",
+      "AP_Logger",
+      "AP_Mission",
+      "RC_Channel",
+      "RangeFinder",
+      "ModeZigZag",
+      "Copter",
+      "ModeAcro",
+      "AC_AttitudeControl",
+      "AP_Parachute",
+      "AP_Arming",
+      "Copter::SurfaceTracking",
+      "GCS",
+      "AP_Winch"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "SIM"
+    ]
+  },
+  "Mode": {
+    "calls": [
+      "AC_PosControl",
+      "AC_PrecLand_StateMachine",
+      "AC_PrecLand",
+      "AP_Logger",
+      "Copter",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Mode::AutoYaw": {
+    "calls": [
+      "Copter",
+      "RC_Channel",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Avoidance_Copter": {
+    "calls": [
+      "Copter",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_Arming_Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeAcro": {
+    "calls": [
+      "RC_Channel",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeAltHold": {
+    "calls": [
+      "AC_PosControl",
+      "RC_Channel",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_WPNav": {
+    "calls": [
+      "AC_PosControl",
+      "AP_AHRS",
+      "AP_Param",
+      "AP_Terrain"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeAuto": {
+    "calls": [
+      "AP_Logger",
+      "AP_Mission_ChangeDetector",
+      "Mode::AutoYaw",
+      "AC_WPNav",
+      "AC_AttitudeControl",
+      "AP_Arming_Copter",
+      "AP_InternalError",
+      "AP_RTC",
+      "AP_Mission",
+      "AP_Motors",
+      "AC_Fence",
+      "GCS",
+      "AP_AHRS",
+      "AP_Mount",
+      "Mode",
+      "Copter",
+      "AC_Circle",
+      "Copter::SurfaceTracking",
+      "AP_InertialNav",
+      "AP",
+      "AC_PosControl",
+      "_AutoTakeoff",
+      "AC_PrecLand_StateMachine",
+      "AP_HAL",
+      "ModeGuided",
+      "PayloadPlace",
+      "ModeRTL",
+      "AP_LandingGear"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "TERR",
+      "PL",
+      "MODE"
+    ]
+  },
+  "PayloadPlace": {
+    "calls": [
+      "AP",
+      "AC_PosControl",
+      "AP_Motors",
+      "Mode::AutoYaw",
+      "Mode",
+      "AP_HAL",
+      "Copter",
+      "AP_Gripper",
+      "GCS",
+      "AP_InternalError",
+      "AP_InertialNav"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "IMU"
+    ]
+  },
+  "AC_AutoTune_Multi": {
+    "calls": [
+      "AP",
+      "AC_AutoTune",
+      "AP_Param",
+      "AP_Logger",
+      "AP_ParamT",
+      "AP_HAL",
+      "AC_P",
+      "LowPassFilter",
+      "AC_AttitudeControl",
+      "AC_PID",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "RATE"
+    ]
+  },
+  "ModeAutoTune": {
+    "calls": [
+      "Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AutoTune": {
+    "calls": [
+      "AC_AutoTune",
+      "AC_PosControl",
+      "AP_Logger",
+      "RC_Channel",
+      "Copter",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeGuided": {
+    "calls": [
+      "AC_PosControl",
+      "AP_Logger",
+      "Copter",
+      "AC_Fence",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeBrake": {
+    "calls": [
+      "AC_PosControl",
+      "Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeCircle": {
+    "calls": [
+      "AC_PosControl",
+      "AP_AHRS",
+      "RC_Channel",
+      "Copter",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeDrift": {
+    "calls": [
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeFlip": {
+    "calls": [
+      "Copter",
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeFlowHold": {
+    "calls": [
+      "AC_PosControl",
+      "AP_AHRS",
+      "AP_Logger",
+      "RC_Channel",
+      "Copter",
+      "AP_InertialSensor",
+      "AC_AttitudeControl",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeGuidedNoGPS": {
+    "calls": [
+      "ModeGuided"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "ModeLand": {
+    "calls": [
+      "AC_PosControl",
+      "AC_PrecLand_StateMachine",
+      "AP_Logger",
+      "Copter",
+      "AC_Fence",
+      "AP_Arming_Copter",
+      "AP_LandingGear"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeLoiter": {
+    "calls": [
+      "AC_PrecLand",
+      "AC_PosControl",
+      "RC_Channel",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModePosHold": {
+    "calls": [
+      "AC_PosControl",
+      "AC_Loiter",
+      "Mode::_TakeOff",
+      "RC_Channel",
+      "AP_Motors",
+      "Mode",
+      "AC_AttitudeControl",
+      "Copter::SurfaceTracking",
+      "AP_InertialNav"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS"
+    ]
+  },
+  "ModeRTL": {
+    "calls": [
+      "AP",
+      "AC_PosControl",
+      "AC_PrecLand_StateMachine",
+      "AP_Logger",
+      "AP_Motors",
+      "Mode::AutoYaw",
+      "AC_WPNav",
+      "AP_HAL",
+      "Copter",
+      "Mode",
+      "LowPassFilter",
+      "AC_Fence",
+      "AC_AttitudeControl",
+      "AP_Rally",
+      "AP_Arming_Copter",
+      "GCS",
+      "AP_LandingGear"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "TERR"
+    ]
+  },
+  "ModeSmartRTL": {
+    "calls": [
+      "AP",
+      "AC_PosControl",
+      "AP_Motors",
+      "Mode::AutoYaw",
+      "AC_WPNav",
+      "AP_SmartRTL",
+      "Mode",
+      "AP_HAL",
+      "Copter",
+      "AC_AttitudeControl",
+      "ModeRTL",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "SRTL"
+    ]
+  },
+  "ModeStabilize": {
+    "calls": [
+      "RC_Channel",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeSystemId": {
+    "calls": [
+      "RC_Channel",
+      "Copter",
+      "AP_InertialSensor",
+      "AC_AttitudeControl",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ModeThrow": {
+    "calls": [
+      "AP",
+      "AC_PosControl",
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_Motors",
+      "AP_HAL",
+      "Mode",
+      "Copter",
+      "AC_AttitudeControl",
+      "GCS",
+      "AP_InertialNav"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "ATT",
+      "POS"
+    ]
+  },
+  "ModeTurtle": {
+    "calls": [
+      "GCS",
+      "RC_Channel",
+      "AP_Motors",
+      "AP_HAL",
+      "Mode",
+      "Copter",
+      "Thrust_Linearization",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "ARM",
+      "MODE"
+    ]
+  },
+  "ModeZigZag": {
+    "calls": [
+      "AC_PosControl",
+      "AP_Logger",
+      "RC_Channel",
+      "Copter",
+      "AC_AttitudeControl",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Copter::SurfaceTracking": {
+    "calls": [
+      "Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Mode::_TakeOff": {
+    "calls": [
+      "AC_PosControl",
+      "Copter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "_AutoTakeoff": {
+    "calls": [
+      "AC_PosControl",
+      "Copter",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed": {
+    "calls": [
+      "AP",
+      "AP_Airspeed_MS5525",
+      "AP_Airspeed_DLVR",
+      "AP_Airspeed_Analog",
+      "AP_Airspeed_MSP",
+      "Airspeed_Calibration",
+      "AP_Param",
+      "AP_Logger",
+      "SRV_Channels",
+      "AP_AHRS",
+      "AP_Airspeed_MS4525",
+      "AP_Airspeed_Backend",
+      "AP_ParamT",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_Airspeed_External",
+      "AP_Airspeed_DroneCAN",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "RATE",
+      "VER"
+    ]
+  },
+  "AP_Airspeed_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_AHRS": {
+    "calls": [
+      "AP_AHRS_View",
+      "AP_Airspeed",
+      "AP_Logger",
+      "AP_AHRS_Backend",
+      "AP_InternalError",
+      "AP_AHRS_DCM",
+      "WithSemaphore",
+      "QuaternionT",
+      "GCS",
+      "AP_CustomRotations",
+      "AP_ParamT",
+      "AP_AHRS_External",
+      "AP_InertialSensor",
+      "AP",
+      "AP_BoardConfig",
+      "AP_ExternalAHRS",
+      "Compass",
+      "AP_ParamV",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "NavEKF3",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "DCM"
+    ]
+  },
+  "AP_AHRS_View": {
+    "calls": [
+      "AP_Logger",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_AHRS_DCM": {
+    "calls": [
+      "AP",
+      "AP_Airspeed",
+      "Compass",
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_Baro",
+      "AP_HAL",
+      "AP_AHRS_Backend",
+      "AP_HAL::Util",
+      "AP_InertialSensor",
+      "AP_GPS",
+      "QuaternionT",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "DCM",
+      "ATT"
+    ]
+  },
+  "AP_Baro_MS56XX": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_DPS280": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro": {
+    "calls": [
+      "AP_Airspeed",
+      "AP_Logger",
+      "AP_Baro_ICP201XX",
+      "AP_Baro_BMP388",
+      "AP_HAL::Device",
+      "DerivativeFilter",
+      "WithSemaphore",
+      "GCS",
+      "AP_Baro_ExternalAHRS",
+      "AP_AHRS",
+      "AP_ParamT",
+      "AP_Baro_DroneCAN",
+      "AP",
+      "AP_BoardConfig",
+      "AP_ExternalAHRS",
+      "AP_HAL",
+      "AP_Baro_Backend",
+      "AP_Baro_MS56XX",
+      "AP_Baro_MSP",
+      "AP_HAL::Util",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "ARM",
+      "TERR",
+      "EV",
+      "PL",
+      "RATE",
+      "VER",
+      "GPS"
+    ]
+  },
+  "AP_BattMonitor_Backend": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "IMU"
+    ]
+  },
+  "AP_BattMonitor_SMBus": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_HAL::Device",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor": {
+    "calls": [
+      "AP_BattMonitor_SMBus_Generic",
+      "AP_BattMonitor_SMBus_SUI",
+      "AP_BattMonitor_INA2XX",
+      "AP_BattMonitor_AD7091R5",
+      "MAVLink_routing",
+      "AP_Logger",
+      "AP_BattMonitor_SMBus_NeoDesign",
+      "AP_BattMonitor_DroneCAN",
+      "AP_BattMonitor_FuelFlow",
+      "AP_BattMonitor_Sum",
+      "AP_BattMonitor_FuelLevel_PWM",
+      "GCS",
+      "AP_ParamT",
+      "AP_BattMonitor_Analog",
+      "AP_BattMonitor_FuelLevel_Analog",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_BattMonitor_Backend",
+      "ChibiOS::Semaphore",
+      "AP_Param",
+      "AP_BattMonitor_Synthetic_Current"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT",
+      "BAT"
+    ]
+  },
+  "AP_BattMonitor_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BoardConfig": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_RTC",
+      "AP_Param",
+      "AP_Logger",
+      "AC_PI",
+      "AP_ParamT",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "ExpectDelay",
+      "AP_HAL::Device",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "ARM",
+      "VER",
+      "RCIN",
+      "PARM"
+    ]
+  },
+  "AP_Camera_Backend": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_GPS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Camera": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Camera_MAVLinkCamV2": {
+    "calls": [
+      "GCS_MAVLINK"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Camera_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RunCam": {
+    "calls": [
+      "AP",
+      "AP_HAL::UARTDriver",
+      "RC_Channels",
+      "AP_SerialManager",
+      "GCS",
+      "AP_ParamT",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_CANManager": {
+    "calls": [
+      "AP_DroneCAN",
+      "AP_BoardConfig",
+      "AP_PiccoloCAN",
+      "ByteBuffer",
+      "WithSemaphore",
+      "SLCAN::CANIface",
+      "AP_HAL",
+      "AP_HAL::CANFrame",
+      "GCS_MAVLINK",
+      "AP_HAL::Util",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "SLCAN::CANIface": {
+    "calls": [
+      "AP_CANManager"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Compass": {
+    "calls": [
+      "AP_Logger",
+      "AP_Compass_QMC5883L",
+      "AP_Compass_RM3100",
+      "AP_Compass_IST8310",
+      "AP_Declination",
+      "AP_HAL::Device",
+      "AP_Compass_QMC5883P",
+      "AP_Param",
+      "AP_Compass_MMC3416",
+      "CompassCalibrator",
+      "AP_HAL::OwnPtr",
+      "GCS",
+      "Compass_PerMotor",
+      "AP_CustomRotations",
+      "AP_Compass_AK09916",
+      "AP_AHRS",
+      "AP_Compass_LIS3MDL",
+      "Compass::mag_state",
+      "AP_ParamT",
+      "AP_Compass_IST8308",
+      "GCS_MAVLINK",
+      "AP_Compass_BMM150",
+      "AP",
+      "AP_Compass_HMC5843",
+      "CompassLearn",
+      "AP_ExternalAHRS",
+      "AP_Compass_ExternalAHRS",
+      "AP_Compass_MSP",
+      "AP_HAL",
+      "AP_Compass_DroneCAN"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "ARM",
+      "GPS",
+      "POS",
+      "PL",
+      "RATE",
+      "MAG"
+    ]
+  },
+  "CompassCalibrator": {
+    "calls": [
+      "AP",
+      "CompassCalibrator::CompassSample",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_GeodesicGrid",
+      "ExpectDelay",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "CompassCalibrator::AttitudeSample"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAG"
+    ]
+  },
+  "Compass_PerMotor": {
+    "calls": [
+      "Compass",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_Backend": {
+    "calls": [
+      "Compass",
+      "AP_HAL::Device",
+      "CompassCalibrator",
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS": {
+    "calls": [
+      "AP_GPS_Backend",
+      "AP_Logger",
+      "AP_GPS_NMEA",
+      "AP_GPS_NOVA",
+      "AP_GPS_SIRF",
+      "AP_RTC",
+      "AP_SerialManager",
+      "AP_GPS_ERB",
+      "WithSemaphore",
+      "AP_GPS_SBP",
+      "AP_GPS_GSOF",
+      "GCS",
+      "RTCM3_Parser",
+      "AP_HAL::UARTDriver",
+      "AP_ParamT",
+      "AP_GPS_SBP2",
+      "AP",
+      "JitterCorrection",
+      "AP_GPS_DroneCAN",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_GPS_SBF",
+      "AP_GPS_UBLOX",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "AP_GPS_Backend": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "JitterCorrection",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_GPS",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "CanardInterface": {
+    "calls": [
+      "ChibiOS::BinarySemaphore",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_HAL::CANFrame",
+      "AP_CANManager",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_GPS_DroneCAN": {
+    "calls": [
+      "AP",
+      "AP_GPS_Backend",
+      "AP_DroneCAN",
+      "AP_BoardConfig",
+      "AP_Logger",
+      "ByteBuffer",
+      "JitterCorrection",
+      "AP_ParamT",
+      "WithSemaphore",
+      "AP_HAL",
+      "Canard::Sender",
+      "AP_CANManager",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "RTCM3_Parser"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "GPS",
+      "POS",
+      "MULT"
+    ]
+  },
+  "AP_GPS_ERB": {
+    "calls": [
+      "AP_GPS_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS_ExternalAHRS": {
+    "calls": [
+      "AP_GPS_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS_GSOF": {
+    "calls": [
+      "AP_GPS_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS_MAV": {
+    "calls": [
+      "AP_GPS_Backend",
+      "JitterCorrection",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAV"
+    ]
+  },
+  "AP_GPS_MSP": {
+    "calls": [
+      "AP_GPS_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS_NMEA": {
+    "calls": [
+      "AP",
+      "AP_GPS_Backend",
+      "AP_Logger",
+      "AP_HAL",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "ATT",
+      "MODE",
+      "VER"
+    ]
+  },
+  "AP_GPS_NOVA": {
+    "calls": [
+      "AP_GPS_Backend",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS"
+    ]
+  },
+  "AP_GPS_SBF": {
+    "calls": [
+      "AP",
+      "AP_GPS_Backend",
+      "AP_HAL",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "GPS",
+      "POS",
+      "VER",
+      "MULT",
+      "ATT"
+    ]
+  },
+  "AP_GPS_SBP": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "AP_GPS_Backend",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT",
+      "GPS",
+      "VER"
+    ]
+  },
+  "AP_GPS_SBP2": {
+    "calls": [
+      "AP",
+      "AP_GPS_Backend",
+      "AP_Logger",
+      "AP_HAL",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "VER"
+    ]
+  },
+  "AP_GPS_SIRF": {
+    "calls": [
+      "AP_GPS_Backend",
+      "AP_GPS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GPS_UBLOX": {
+    "calls": [
+      "AP",
+      "AP_GPS_Backend",
+      "AP_Logger",
+      "AP_HAL",
+      "AP_GPS",
+      "GCS",
+      "RTCM3_Parser"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "VER"
+    ]
+  },
+  "MovingBase": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_HAL::Device": {
+    "calls": [],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_HAL::PWMSource": {
+    "calls": [
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "TERR",
+      "ATT"
+    ]
+  },
+  "AP_InertialSensor_Backend": {
+    "calls": [
+      "AP",
+      "AP_InertialSensor_TCal",
+      "HarmonicNotchFilter",
+      "AP_Logger",
+      "ByteBuffer",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_AccelCal",
+      "AP_InertialSensor::BatchSampler",
+      "AP_InertialSensor",
+      "LowPassFilter2p",
+      "AccelCalibrator",
+      "AP_InertialSensor::HarmonicNotch",
+      "ChibiOS::Semaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_InertialSensor": {
+    "calls": [
+      "AP_Logger",
+      "AP_AccelCal",
+      "AP_InertialSensor_BMI088",
+      "AP_InertialSensor_TCal",
+      "ByteBuffer",
+      "AP_InertialSensor_Invensensev2",
+      "ExpandingString",
+      "AccelCalibrator",
+      "QuaternionT",
+      "GCS",
+      "AP_InertialSensor_Invensensev3",
+      "HarmonicNotchFilter",
+      "AP_AHRS",
+      "AP_ParamT",
+      "LowPassFilter",
+      "AP_InertialSensor_ADIS1647x",
+      "AP",
+      "AP_InertialSensor_ExternalAHRS",
+      "HarmonicNotchFilterParams",
+      "AP_BoardConfig",
+      "AP_ParamV",
+      "AP_ExternalAHRS",
+      "AP_HAL",
+      "AP_InertialSensor::BatchSampler",
+      "ExpectDelay",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER",
+      "IMU"
+    ]
+  },
+  "AP_InertialSensor::BatchSampler": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "GCS",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "BAT",
+      "IMU"
+    ]
+  },
+  "AP_KDECAN_Driver": {
+    "calls": [
+      "CANSensor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_KDECAN": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mission_ChangeDetector": {
+    "calls": [
+      "AP_Mission"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mission": {
+    "calls": [
+      "AP",
+      "AC_Sprayer",
+      "AP_Mission::Mission_Command",
+      "AP_AHRS",
+      "RC_Channel",
+      "AP_ParamT",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_Mount",
+      "AP_Gripper",
+      "AP_Camera",
+      "AP_Parachute",
+      "AP_ServoRelayEvents",
+      "GCS",
+      "AP_Scripting"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "TERR",
+      "PM"
+    ]
+  },
+  "AP_Mission::Mission_Command": {
+    "calls": [],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "VER",
+      "CTRL",
+      "ATT",
+      "MAG"
+    ]
+  },
+  "AP_ParamT": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL": {
+    "calls": [
+      "AP_Airspeed",
+      "AP_BoardConfig",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_Baro"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL_InertialSensor": {
+    "calls": [
+      "AP_InertialSensor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "NavEKF3": {
+    "calls": [
+      "AP",
+      "AP_DAL_InertialSensor",
+      "AP_DAL",
+      "GCS",
+      "AP_ParamT",
+      "AP_NavEKF_Source",
+      "NavEKF3_core",
+      "QuaternionT",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "MAG",
+      "POS"
+    ]
+  },
+  "NavEKF3_core": {
+    "calls": [
+      "AP_DAL_InertialSensor",
+      "AP_DAL_Baro",
+      "AP_Logger",
+      "NavEKF_core_common",
+      "EKFGSF_yaw",
+      "AP_DAL_VisualOdom",
+      "AP_Declination",
+      "AP_InternalError",
+      "AP_DAL_Airspeed",
+      "AP_DAL",
+      "EKF_obs_buffer_t",
+      "QuaternionT",
+      "AP_DAL_Beacon",
+      "GCS",
+      "AP_DAL_GPS",
+      "AP_DAL_RangeFinder",
+      "AP_ParamT",
+      "AP_DAL_Compass",
+      "AP",
+      "EKF_IMU_buffer_t",
+      "AP_NavEKF_Source",
+      "AP_DAL_RangeFinder_Backend",
+      "NavEKF3"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "GPS",
+      "POS",
+      "VER",
+      "MAG",
+      "IMU"
+    ]
+  },
+  "AP_DAL_Compass": {
+    "calls": [
+      "Compass"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL_Airspeed": {
+    "calls": [
+      "AP_Airspeed"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL_GPS": {
+    "calls": [
+      "AP_GPS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Display": {
+    "calls": [
+      "AP",
+      "Display_SSD1306_I2C",
+      "AP_BattMonitor",
+      "Display_SH1106_I2C",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "GPS",
+      "MODE",
+      "BAT"
+    ]
+  },
+  "DroneCAN_RGB_LED": {
+    "calls": [
+      "AP_DroneCAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "IS31FL3195": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "LP5562": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "PCA9685LED_I2C": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_ToneAlarm": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "MMLPlayer",
+      "AP_HAL",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PM"
+    ]
+  },
+  "ToshibaLED_I2C": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OpticalFlow": {
+    "calls": [
+      "AP_OpticalFlow_Calibrator",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_Param",
+      "AP_OpticalFlow_Pixart"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OpticalFlow_Calibrator": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_HAL",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "RATE"
+    ]
+  },
+  "AP_OpticalFlow_HereFlow": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OpticalFlow_PX4Flow": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OpticalFlow_Pixart": {
+    "calls": [
+      "AP",
+      "AP_HAL",
+      "OpticalFlow_backend",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_Param": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "ByteBuffer",
+      "AP_ParamT",
+      "WithSemaphore",
+      "AP_HAL",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AP_Rally": {
+    "calls": [
+      "AP_Logger",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_Wasp": {
+    "calls": [
+      "AP_HAL::UARTDriver",
+      "AP_Param",
+      "AP_RangeFinder_Backend_Serial",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_RangeFinder_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAV",
+      "FMT"
+    ]
+  },
+  "RangeFinder": {
+    "calls": [
+      "AP_RangeFinder_Backend_CAN",
+      "AP_Logger",
+      "AP_RangeFinder_LightWareI2C",
+      "AP_RangeFinder_Benewake_TFMiniPlus",
+      "AP_Param",
+      "AP_RangeFinder_PulsedLightLRF"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_Backend_CAN": {
+    "calls": [
+      "MultiCAN",
+      "AP_BoardConfig",
+      "AP_Param",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_RangeFinder_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MULT"
+    ]
+  },
+  "AP_RangeFinder_Benewake_CAN": {
+    "calls": [
+      "AP_RangeFinder_Backend_CAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_Benewake_TFMiniPlus": {
+    "calls": [
+      "GCS",
+      "AP_HAL",
+      "AP_RangeFinder_Backend",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "VER"
+    ]
+  },
+  "AP_RangeFinder_HC_SR04": {
+    "calls": [
+      "AP_HAL::PWMSource"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_LightWareI2C": {
+    "calls": [
+      "AP_RangeFinder_Backend",
+      "WithSemaphore",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AP_RangeFinder_NRA24_CAN": {
+    "calls": [
+      "AP_RangeFinder_Backend_CAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_PWM": {
+    "calls": [
+      "AP_HAL::PWMSource"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_PulsedLightLRF": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_RangeFinder_Backend",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "VER"
+    ]
+  },
+  "AP_RangeFinder_TOFSenseP_CAN": {
+    "calls": [
+      "AP_RangeFinder_Backend_CAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_TeraRangerI2C": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_USD1_CAN": {
+    "calls": [
+      "AP_RangeFinder_Backend_CAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_VL53L0X": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Scheduler": {
+    "calls": [
+      "AP",
+      "AP_Vehicle",
+      "AP_Logger",
+      "AP::PerfInfo",
+      "AP_HAL",
+      "ExpandingString",
+      "AP_InertialSensor",
+      "ChibiOS::Semaphore",
+      "AP_Param",
+      "AP_InternalError",
+      "AP::PerfInfo::TaskInfo"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AP_SerialManager": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Terrain": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_AHRS",
+      "GCS",
+      "AP_Logger",
+      "AP_Mission",
+      "AP_HAL",
+      "GCS_MAVLINK",
+      "AP_HAL::Util",
+      "AP_Rally",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "TERR",
+      "PM"
+    ]
+  },
+  "RC_Channels": {
+    "calls": [
+      "RC_Channel"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Logger_Backend": {
+    "calls": [
+      "AP_Logger",
+      "AP_Mission",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Logger": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "RC_Channels",
+      "AP_BoardConfig",
+      "AP_Logger_Backend",
+      "Compass",
+      "AP_Param",
+      "SRV_Channels",
+      "AP_RSSI",
+      "AP_ParamT",
+      "AP_HAL",
+      "WithSemaphore",
+      "GCS_MAVLINK",
+      "AP_HAL::Util",
+      "AP_Logger::FileContent",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "PM",
+      "RCIN"
+    ]
+  },
+  "AP_Logger_File": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_RTC",
+      "AP_Logger_Backend",
+      "AP_AHRS",
+      "AP_Logger",
+      "ByteBuffer",
+      "AP_Logger_RateLimiter",
+      "AP_HAL",
+      "WithSemaphore",
+      "ExpectDelay",
+      "FileData",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "FILE",
+      "PM",
+      "IMU"
+    ]
+  },
+  "AP_Logger_RateLimiter": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "LoggerMessageWriter_DFLogStart": {
+    "calls": [
+      "AP_Param",
+      "AP_Scheduler"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "LoggerMessageWriter_WriteAllRallyPoints": {
+    "calls": [
+      "AP_Scheduler"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "LoggerMessageWriter_WriteEntireMission": {
+    "calls": [
+      "AP_Mission",
+      "AP_Scheduler"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "LoggerMessageWriter_Write_Polyfence": {
+    "calls": [
+      "AC_PolyFence_loader",
+      "AC_Fence",
+      "AP_Scheduler"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Filters": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Filter_params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_NotchFilter_params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "HarmonicNotchFilterParams": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "MAVLink_routing": {
+    "calls": [
+      "GCS_MAVLINK"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Frsky_Backend": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Baro",
+      "AP_RPM"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "GCS_MAVLINK_InProgress": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_Airspeed"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "GCS_MAVLINK_Parameters": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "RC_Channel": {
+    "calls": [
+      "AP_Logger",
+      "AP_ServoRelayEvents",
+      "AP_ADSB",
+      "AP_Mission",
+      "AP_Gripper",
+      "AC_Fence",
+      "AP_Camera",
+      "AP_VisualOdom",
+      "GCS",
+      "AP_RunCam",
+      "AP_OpticalFlow",
+      "RC_Channels",
+      "AP_BattMonitor",
+      "AP_AHRS",
+      "AP_GyroFFT",
+      "SRV_Channels",
+      "AP_ParamT",
+      "AP_Mount",
+      "AP_InertialSensor",
+      "AP_Torqeedo",
+      "AP",
+      "AC_Sprayer",
+      "Compass",
+      "AP_VideoTX",
+      "AP_HAL",
+      "AP_Param",
+      "AP_LandingGear"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "POS"
+    ]
+  },
+  "SRV_Channel": {
+    "calls": [
+      "AP_Param",
+      "RC_Channel"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "SRV_Channels": {
+    "calls": [
+      "AP_DroneCAN",
+      "AP_Logger",
+      "AP_PiccoloCAN",
+      "AP_BLHeli",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RPM": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "ModeFilter",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_RPM_Backend",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PM"
+    ]
+  },
+  "AP_RPM_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RPM_Backend": {
+    "calls": [
+      "AP_RPM"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RPM_Pin": {
+    "calls": [
+      "GCS",
+      "ModeFilter",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT",
+      "PM"
+    ]
+  },
+  "AP_RSSI": {
+    "calls": [
+      "AP_HAL::PWMSource",
+      "GCS_MAVLINK"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Backend": {
+    "calls": [
+      "AP",
+      "AP_Terrain",
+      "RC_Channels",
+      "AP_Logger",
+      "AP_AHRS",
+      "RC_Channel",
+      "AP_Mount",
+      "AP_ParamT",
+      "AP_HAL",
+      "WithSemaphore",
+      "QuaternionT",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "AP_Mount": {
+    "calls": [
+      "AP_Mount_Backend",
+      "AP_Mount_Xacti",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Alexmos": {
+    "calls": [
+      "AP_Mount_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Gremsy": {
+    "calls": [
+      "AP_Mount_Backend",
+      "GCS_MAVLINK"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_SToRM32": {
+    "calls": [
+      "AP_Mount_Backend",
+      "GCS_MAVLINK"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_SToRM32_serial": {
+    "calls": [
+      "AP_Mount_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Scripting": {
+    "calls": [
+      "AP_Mount_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Servo": {
+    "calls": [
+      "AP_Mount_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Siyi": {
+    "calls": [
+      "AP_Mount_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Viewpro": {
+    "calls": [
+      "AP_Mount_Backend",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Mount_Xacti": {
+    "calls": [
+      "AP",
+      "AP_HAL::Device",
+      "AP_Mount_Backend",
+      "AP_DroneCAN",
+      "AP_RTC",
+      "AP_BoardConfig",
+      "AP_AHRS",
+      "AP_Mount_Backend::MountTarget",
+      "AP_HAL",
+      "WithSemaphore",
+      "Canard::Sender",
+      "QuaternionT",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "MODE",
+      "VER",
+      "MAG",
+      "ATT"
+    ]
+  },
+  "AP_Button": {
+    "calls": [
+      "AP_HAL::PWMSource",
+      "RC_Channel"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Networking": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_SerialManager",
+      "GCS",
+      "SocketAPM",
+      "WithSemaphore",
+      "AP_Networking_IPV4",
+      "ChibiOS::Semaphore",
+      "AP_Param",
+      "AP_Networking::Port",
+      "AP_Networking_MAC"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "FILE"
+    ]
+  },
+  "AP_Networking_ChibiOS": {
+    "calls": [
+      "AP_Networking"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Networking_IPV4": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Networking_MAC": {
+    "calls": [
+      "AP_Param",
+      "AP_Networking"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Networking::Port": {
+    "calls": [
+      "AP_Networking"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Frsky_Parameters": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RCTelemetry": {
+    "calls": [
+      "AP",
+      "AP_AHRS",
+      "ByteBuffer",
+      "AP_HAL",
+      "WithSemaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "GPS",
+      "POS",
+      "VER",
+      "TERR"
+    ]
+  },
+  "AP_Frsky_SPort_Passthrough": {
+    "calls": [
+      "AP_Terrain",
+      "AP_BattMonitor",
+      "AP_AHRS",
+      "AP_RCTelemetry",
+      "AP_Frsky_MAVliteMsgHandler",
+      "AC_Fence",
+      "AP_RPM"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "`'AP_Frsky_SPort_Passthrough": {
+    "calls": [
+      "AP_RCTelemetry"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Relay": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_Logger",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Relay::DroneCAN": {
+    "calls": [
+      "AP_DroneCAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_ServoRelayEvents": {
+    "calls": [
+      "AP",
+      "SRV_Channel",
+      "AP_HAL",
+      "AP_Relay",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_Volz_Protocol": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_SBusOut": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_IOMCU": {
+    "calls": [
+      "AP",
+      "AP_HAL::UARTDriver",
+      "RC_Channels",
+      "AP_BoardConfig",
+      "AP_Logger",
+      "ByteBuffer",
+      "AP_HAL",
+      "AP_ESC_Telem_Backend",
+      "AP_Arming",
+      "AP_InternalError",
+      "AP_ROMFS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "POS",
+      "VER"
+    ]
+  },
+  "AP_Parachute": {
+    "calls": [
+      "AP_Logger",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_PiccoloCAN": {
+    "calls": [
+      "AP_EFI_Currawong_ECU",
+      "SRV_Channel",
+      "AP_Logger",
+      "SRV_Channels",
+      "ChibiOS::BinarySemaphore",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_CANManager",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "VER",
+      "MULT"
+    ]
+  },
+  "AP_RCProtocol_Backend": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RCProtocol_CRSF": {
+    "calls": [
+      "AP_CRSF_Telem"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RCProtocol_GHST": {
+    "calls": [
+      "AP_GHST_Telem"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_TempCalibration": {
+    "calls": [
+      "AP_InertialSensor",
+      "AP_Baro"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_VisualOdom": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_VisualOdom_Backend": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_VisualOdom_IntelT265": {
+    "calls": [
+      "AP",
+      "AP_AHRS",
+      "GCS",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "QuaternionT",
+      "AP_VisualOdom_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT"
+    ]
+  },
+  "AP_VisualOdom_MAV": {
+    "calls": [
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BLHeli": {
+    "calls": [
+      "AP",
+      "AP_HAL::UARTDriver",
+      "AP_Param",
+      "AP_SerialManager",
+      "SRV_Channels",
+      "AP_Motors",
+      "AP_ParamT",
+      "AP_HAL",
+      "AP_ESC_Telem_Backend",
+      "ExpectDelay",
+      "AP_HAL::RCOutput",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM",
+      "MODE",
+      "DCM",
+      "PM",
+      "BAT",
+      "EV",
+      "VER",
+      "ATT"
+    ]
+  },
+  "AP_Proximity": {
+    "calls": [
+      "AP_Logger",
+      "AP_Param",
+      "AP_Proximity_MR72_CAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Proximity_Backend": {
+    "calls": [
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Proximity_MR72_CAN": {
+    "calls": [
+      "AP_Proximity_Temp_Boundary",
+      "AP_Proximity_Backend",
+      "MultiCAN",
+      "AP_BoardConfig",
+      "AP_Proximity_Boundary_3D",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MULT"
+    ]
+  },
+  "AP_Proximity_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Proximity_RPLidarA2": {
+    "calls": [
+      "AP",
+      "AP_Proximity_Backend",
+      "AP_Proximity_Boundary_3D",
+      "AP_HAL",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_Gripper": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RTC": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_Sprayer": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_Fence": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "AP_AHRS",
+      "GCS",
+      "AP_HAL",
+      "AC_PolyFence_loader",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS"
+    ]
+  },
+  "AC_PolyFence_loader": {
+    "calls": [
+      "AP",
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_ParamT",
+      "AP_HAL",
+      "GCS_MAVLINK",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS",
+      "MULT",
+      "PM",
+      "PL",
+      "VER"
+    ]
+  },
+  "AP_OAPathPlanner": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_Avoid": {
+    "calls": [
+      "AP_Logger",
+      "AP_AHRS",
+      "AC_PolyFence_loader",
+      "AC_Fence",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OABendyRuler": {
+    "calls": [
+      "AC_PolyFence_loader",
+      "AC_Fence",
+      "AP_Param",
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OADatabase": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_LandingGear": {
+    "calls": [
+      "AP",
+      "AP_Param",
+      "AP_Logger",
+      "SRV_Channels",
+      "AP_ParamT",
+      "AP_HAL",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_RobotisServo": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_NMEA_Output": {
+    "calls": [
+      "AP_AHRS",
+      "AP_InertialSensor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Filesystem_FATFS": {
+    "calls": [
+      "AP_Filesystem_Backend",
+      "GCS",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT"
+    ]
+  },
+  "AP_Filesystem_Mission": {
+    "calls": [
+      "AP",
+      "MissionItemProtocol_Rally",
+      "AP_Mission",
+      "MissionItemProtocol_Fence",
+      "AP_HAL",
+      "WithSemaphore",
+      "AC_PolyFence_loader",
+      "AC_Fence",
+      "ExpandingString",
+      "AP_Rally",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_Filesystem_Param": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Filesystem_Sys": {
+    "calls": [
+      "AP",
+      "AP_CANManager",
+      "ExpandingString",
+      "AP_Scheduler"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PARM",
+      "ARM"
+    ]
+  },
+  "AP_ADSB": {
+    "calls": [
+      "AP",
+      "AP_RTC",
+      "AP_Param",
+      "GCS",
+      "AP_AHRS",
+      "ByteBuffer",
+      "AP_Baro",
+      "AP_Logger",
+      "AP_HAL",
+      "AP_ADSB_Sagetech",
+      "AP_HAL::Util",
+      "AP_GPS",
+      "AP_ADSB_uAvionix_MAVLink",
+      "AP_ADSB_uAvionix_UCP",
+      "AP_ADSB_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AC_PI": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PID": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PI_2D": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_EFI": {
+    "calls": [
+      "AP_EFI_Backend",
+      "AP_EFI_Currawong_ECU",
+      "AP_EFI_Serial_Lutan",
+      "AP_EFI_DroneCAN",
+      "AP_EFI_Serial_MS",
+      "AP",
+      "AP_EFI_ThrLin",
+      "AP_EFI_Serial_Hirth",
+      "AP_Logger",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_EFI_NWPMU",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PM"
+    ]
+  },
+  "AP_EFI_DroneCAN": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_EFI_NWPMU": {
+    "calls": [
+      "AP_EFI_Backend",
+      "CANSensor",
+      "AP_HAL",
+      "WithSemaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PM",
+      "VER"
+    ]
+  },
+  "AP_EFI_Serial_Hirth": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_EFI_ThrLin": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Hott_Telem": {
+    "calls": [
+      "AP",
+      "AP_HAL::UARTDriver",
+      "AP_RTC",
+      "AP_Airspeed",
+      "AP_BattMonitor",
+      "AP_SerialManager",
+      "AP_AHRS",
+      "AP_Baro",
+      "WithSemaphore",
+      "AP_Stats",
+      "AP_GPS",
+      "AP_RPM"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ARM"
+    ]
+  },
+  "AP_ESC_Telem": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Stats": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_GyroFFT": {
+    "calls": [
+      "AP",
+      "GCS",
+      "AP_Logger",
+      "ByteBuffer",
+      "AP_GyroFFT::MedianLowPassFilter3dFloat",
+      "AP_HAL",
+      "WithSemaphore",
+      "LowPassFilter",
+      "AP_InertialSensor",
+      "ExpectDelay",
+      "AP_HAL::Util",
+      "ChibiOS::Semaphore",
+      "AP_Param",
+      "AP_HAL::DSP"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "RATE",
+      "PM",
+      "VER"
+    ]
+  },
+  "AP_GHST_Telem": {
+    "calls": [
+      "AP",
+      "AP_RCProtocol_GHST",
+      "AP_BattMonitor",
+      "AP_SerialManager",
+      "AP_AHRS",
+      "Compass",
+      "ByteBuffer",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_RCTelemetry",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "RATE"
+    ]
+  },
+  "AP_Spektrum_Telem": {
+    "calls": [
+      "AP_Airspeed",
+      "AP_BattMonitor",
+      "Compass",
+      "AP_AHRS",
+      "AP_RCTelemetry",
+      "AP_RPM"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_CRSF_Telem": {
+    "calls": [
+      "AP",
+      "AP_OSD_ParamSetting",
+      "AP_BattMonitor",
+      "AP_SerialManager",
+      "AP_Frsky_Telem",
+      "ByteBuffer",
+      "AP_OSD_ParamScreen",
+      "AP_ParamT",
+      "AP_HAL",
+      "AP_VideoTX",
+      "WithSemaphore",
+      "AP_RCTelemetry",
+      "AP_HAL::Util",
+      "AP_RCProtocol_CRSF",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "RATE"
+    ]
+  },
+  "AP_Generator": {
+    "calls": [
+      "AP_Param",
+      "AP_Generator_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER",
+      "ATT",
+      "BAT"
+    ]
+  },
+  "AP_Generator_IE_2400": {
+    "calls": [
+      "AP",
+      "AP_Generator_IE_FuelCell",
+      "AP_Logger",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER",
+      "ATT",
+      "PM",
+      "BAT"
+    ]
+  },
+  "AP_Generator_RichenPower": {
+    "calls": [
+      "AP",
+      "AP_HAL::UARTDriver",
+      "AP_Generator_Backend",
+      "AP_SerialManager",
+      "AP_Logger",
+      "SRV_Channels",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MODE",
+      "ARM",
+      "PM"
+    ]
+  },
+  "AP_MSP_Telem_Backend": {
+    "calls": [
+      "AP_Airspeed",
+      "Compass",
+      "AP_AHRS",
+      "AP_Baro",
+      "AP_GPS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_MSP": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_ExternalAHRS": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS_MicroStrain7",
+      "AP_ExternalAHRS_VectorNav",
+      "AP_Param",
+      "AP_AHRS",
+      "AP_Logger",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_ExternalAHRS_InertialLabs",
+      "AP_HAL::Util",
+      "QuaternionT",
+      "ChibiOS::Semaphore",
+      "AP_ExternalAHRS_MicroStrain5"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EAHR"
+    ]
+  },
+  "AP_ExternalAHRS_MicroStrain5": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS_backend",
+      "AP_HAL::UARTDriver",
+      "AP_BoardConfig",
+      "AP_SerialManager",
+      "Compass",
+      "AP_Baro",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_MicroStrain",
+      "AP_HAL::Util",
+      "AP_InertialSensor",
+      "AP_GPS",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "AP_ExternalAHRS_MicroStrain7": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS_backend",
+      "AP_HAL::UARTDriver",
+      "AP_BoardConfig",
+      "AP_SerialManager",
+      "Compass",
+      "AP_Baro",
+      "AP_ParamT",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_MicroStrain",
+      "AP_HAL::Util",
+      "AP_InertialSensor",
+      "AP_GPS",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "AP_ExternalAHRS_VectorNav": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS_backend",
+      "AP_HAL::UARTDriver",
+      "AP_BoardConfig",
+      "AP_SerialManager",
+      "Compass",
+      "AP_Logger",
+      "AP_Baro",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_HAL::Util",
+      "AP_InertialSensor",
+      "AP_GPS",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS"
+    ]
+  },
+  "AP_ExternalAHRS_InertialLabs": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS_backend",
+      "AP_HAL::UARTDriver",
+      "AP_Airspeed",
+      "AP_SerialManager",
+      "Compass",
+      "AP_Logger",
+      "AP_Baro",
+      "AP_ParamT",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_GPS",
+      "AP_InertialSensor",
+      "QuaternionT",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "GPS",
+      "POS",
+      "MSG"
+    ]
+  },
+  "AP_VideoTX": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_FETtecOneWire": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_CustomRotations": {
+    "calls": [
+      "AP_Param",
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_CustomRotation_params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_AttitudeControl_Multi": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_AttitudeControl_Multi_6DoF": {
+    "calls": [
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_CommandModel": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PosControl": {
+    "calls": [
+      "AP",
+      "AC_PID_2D",
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_InternalError",
+      "AP_HAL::Util",
+      "AC_PID_Basic",
+      "AC_P_1D",
+      "AC_PID",
+      "AP_Param",
+      "AC_P_2D",
+      "AP_InertialNav"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS"
+    ]
+  },
+  "AC_WeatherVane": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PrecLand_StateMachine": {
+    "calls": [
+      "AP",
+      "AP_AHRS",
+      "GCS",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AC_PrecLand": {
+    "calls": [
+      "AP",
+      "PosVelEKF",
+      "AP_Logger",
+      "AC_PrecLand_IRLock",
+      "AP_AHRS",
+      "AP_HAL",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AC_Circle": {
+    "calls": [
+      "AC_PosControl",
+      "AP_Logger",
+      "AP_Param",
+      "AP_Terrain"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_WPNav_OA": {
+    "calls": [
+      "AC_PosControl",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_Loiter": {
+    "calls": [
+      "AC_PosControl",
+      "AP_AHRS",
+      "AP_Param",
+      "AC_AttitudeControl"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_InertialNav": {
+    "calls": [
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_MotorsCoax": {
+    "calls": [
+      "AP_MotorsMulticopter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_MotorsMatrix": {
+    "calls": [
+      "Thrust_Linearization",
+      "AP_Motors",
+      "LowPassFilter",
+      "AP_MotorsMulticopter"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL"
+    ]
+  },
+  "AP_MotorsMatrix_Scripting_Dynamic": {
+    "calls": [
+      "AP_MotorsMatrix"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_MotorsSingle": {
+    "calls": [
+      "AP_MotorsMulticopter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_MotorsTri": {
+    "calls": [
+      "AP_MotorsMulticopter"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Thrust_Linearization": {
+    "calls": [
+      "AP_Baro",
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Avoidance": {
+    "calls": [
+      "AP_AHRS",
+      "AP_ADSB"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_SmartRTL": {
+    "calls": [
+      "AP",
+      "AP_Param",
+      "AP_Logger",
+      "AP_AHRS",
+      "AP_HAL",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "POS"
+    ]
+  },
+  "AP_Beacon": {
+    "calls": [
+      "AP_Logger",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Arming": {
+    "calls": [
+      "AP_Terrain",
+      "AP_DroneCAN",
+      "AP_Airspeed",
+      "AP_Logger",
+      "AP::PerfInfo",
+      "RangeFinder",
+      "AP_Rally",
+      "AP_Parachute",
+      "AP_Declination",
+      "AP_InternalError",
+      "AP_Scripting",
+      "AP_RPM",
+      "AP_IOMCU",
+      "SRV_Channel",
+      "AP_SerialManager",
+      "AP_Button",
+      "AP_Mission",
+      "RC_Channel",
+      "WithSemaphore",
+      "AC_Fence",
+      "AP_GPS",
+      "AP_VisualOdom",
+      "GCS",
+      "AP_RunCam",
+      "AP_OSD",
+      "RC_Channels",
+      "AP_BattMonitor",
+      "AP_AHRS",
+      "AP_GyroFFT",
+      "AP_PiccoloCAN",
+      "AP_Baro",
+      "AP_ParamT",
+      "AP_Mount",
+      "AP_Relay",
+      "AP_InertialSensor",
+      "AP",
+      "AP_BoardConfig",
+      "Compass",
+      "AP_HAL",
+      "AP_Proximity",
+      "AP_Generator",
+      "AP_FETtecOneWire",
+      "AP_HAL::Util"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "ARM",
+      "POS",
+      "MODE",
+      "TERR",
+      "MULT",
+      "PM",
+      "BAT",
+      "GPS",
+      "PL",
+      "RATE",
+      "RFND",
+      "MAG"
+    ]
+  },
+  "AP_Winch": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Winch_Daiwa": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Winch_PWM": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Follow": {
+    "calls": [
+      "AP_Logger",
+      "AP_Param",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_LTM_Telem": {
+    "calls": [
+      "AP_AHRS",
+      "AP_Airspeed",
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OSD": {
+    "calls": [
+      "AP",
+      "AP_BattMonitor",
+      "AP_OSD_MSP_DisplayPort",
+      "AP_ESC_Telem",
+      "AP_AHRS",
+      "AP_OSD_AbstractScreen",
+      "AP_RSSI",
+      "AP_OSD_ParamScreen",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "AP_OSD_MSP"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_OSD_Screen": {
+    "calls": [
+      "AP_Terrain",
+      "AP_BattMonitor",
+      "AP_Airspeed",
+      "AP_AHRS",
+      "AP_Baro",
+      "AC_Fence",
+      "AP_Param",
+      "AP_RPM"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OSD_MSP_DisplayPort": {
+    "calls": [
+      "AP",
+      "AP_MSP",
+      "GCS",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_OSD_ParamScreen": {
+    "calls": [
+      "RC_Channel",
+      "AP_Param",
+      "AP_Arming"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OSD_ParamSetting": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_AutoTune": {
+    "calls": [
+      "AP",
+      "AC_PosControl",
+      "AP_AHRS_View",
+      "AP_AHRS",
+      "AP_Logger",
+      "AP_Motors",
+      "AP_HAL",
+      "LowPassFilter",
+      "GCS",
+      "AP_InertialNav"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "VER"
+    ]
+  },
+  "ChibiOS::CANIface": {
+    "calls": [
+      "ByteBuffer",
+      "AP_HAL::CANFrame",
+      "AP_HAL",
+      "AP_CANManager",
+      "ExpandingString",
+      "AP_HAL::CANIface"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "RATE",
+      "VER",
+      "MODE"
+    ]
+  },
+  "ChibiOS::Scheduler": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "ChibiOS::AnalogIn",
+      "AP_Logger",
+      "ChibiOS::RCInput",
+      "AP_HAL",
+      "WithSemaphore",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "AP_InternalError",
+      "AP_IOMCU"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "RCOU",
+      "RCIN"
+    ]
+  },
+  "ChibiOS::UARTDriver": {
+    "calls": [
+      "ChibiOS::Shared_DMA"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::RCOutput": {
+    "calls": [
+      "ChibiOS::Shared_DMA",
+      "ChibiOS::GPIO",
+      "ChibiOS::Util",
+      "AP_BoardConfig",
+      "ByteBuffer",
+      "SRV_Channels",
+      "AP_HAL",
+      "WithSemaphore",
+      "ExpandingString",
+      "AP_HAL::Util",
+      "AP_HAL::RCOutput",
+      "GCS",
+      "AP_IOMCU"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "RCOU",
+      "MODE"
+    ]
+  },
+  "ChibiOS::RCInput": {
+    "calls": [
+      "AP",
+      "GCS",
+      "ByteBuffer",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_RCProtocol",
+      "ChibiOS::SoftSigReaderInt",
+      "AP_IOMCU"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "RCIN"
+    ]
+  },
+  "ChibiOS::Storage": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_HAL",
+      "WithSemaphore",
+      "ExpectDelay",
+      "AP_RAMTRON",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PM"
+    ]
+  },
+  "HAL_ChibiOS": {
+    "calls": [
+      "ChibiOS::Shared_DMA",
+      "ChibiOS::Scheduler",
+      "ChibiOS::Util"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Scripting": {
+    "calls": [
+      "AP",
+      "AP_Filesystem",
+      "AP_Param",
+      "ByteBuffer",
+      "AP_ParamT",
+      "AP_HAL",
+      "WithSemaphore",
+      "lua_scripts",
+      "SocketAPM",
+      "AP_HAL::PWMSource",
+      "AP_HAL::Util",
+      "AP_HAL::OwnPtr",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "PM"
+    ]
+  },
+  "lua_scripts": {
+    "calls": [
+      "AP",
+      "MultiHeap",
+      "AP_Filesystem",
+      "AP_Logger",
+      "AP_HAL",
+      "WithSemaphore",
+      "AP_HAL::Util",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "FILE",
+      "PM"
+    ]
+  },
+  "AP_DroneCAN": {
+    "calls": [
+      "AP_DroneCAN_DNA_Server",
+      "AP_EFI_DroneCAN",
+      "AP_Logger",
+      "AP_Proximity_DroneCAN",
+      "AP_BattMonitor_DroneCAN",
+      "Canard::HandlerList",
+      "AP_ADSB",
+      "AP_Mount_Xacti",
+      "WithSemaphore",
+      "AP_ESC_Telem_Backend",
+      "Canard::TransferObject",
+      "AP_GPS",
+      "AP_Airspeed_DroneCAN",
+      "GCS",
+      "AP_Relay::DroneCAN",
+      "SRV_Channels",
+      "AP_ParamT",
+      "Canard::Sender",
+      "AP_HAL::RCOutput",
+      "AP_Baro_DroneCAN",
+      "AP_DroneCAN_Serial",
+      "CanardInterface",
+      "AP",
+      "AP_RangeFinder_DroneCAN",
+      "AP_RCProtocol_DroneCAN",
+      "AP_Compass_DroneCAN",
+      "AP_OpticalFlow_HereFlow",
+      "AP_BoardConfig",
+      "AP_GPS_DroneCAN",
+      "AP_HAL",
+      "AP_CANManager",
+      "AP_HAL::Util",
+      "ChibiOS::Semaphore",
+      "AP_Param"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AP_DroneCAN_DNA_Server": {
+    "calls": [
+      "AP",
+      "AP_DroneCAN",
+      "AP_Logger",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_CANManager",
+      "Canard::TransferObject",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "VER"
+    ]
+  },
+  "AP_DroneCAN_Serial": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_ASP5033": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_DLVR": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_DroneCAN": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_CANManager",
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_External": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_MS4525": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_MS5525": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_MSP": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Airspeed_SDP3X": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_AccelCal": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AccelCalibrator",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_AHRS_External": {
+    "calls": [
+      "AP_ExternalAHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_BMP085": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_BMP280": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_BMP388": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_BMP581": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_DroneCAN": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_BoardConfig",
+      "AP_Baro",
+      "WithSemaphore",
+      "AP_Baro_Backend",
+      "AP_CANManager",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO"
+    ]
+  },
+  "AP_Baro_ExternalAHRS": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_FBM320": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_ICP201XX": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_LPS2XH": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_MSP": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Baro_SPL06": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_AD7091R5": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_Analog": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_DroneCAN": {
+    "calls": [
+      "AP",
+      "Canard::HandlerList",
+      "AP_BoardConfig",
+      "AP_Param",
+      "WithSemaphore",
+      "AP_HAL",
+      "Canard::Sender",
+      "AP_CANManager",
+      "Canard::TransferObject",
+      "AP_BattMonitor_Backend",
+      "ChibiOS::Semaphore",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT",
+      "BAT"
+    ]
+  },
+  "AP_BattMonitor_EFI": {
+    "calls": [
+      "AP_EFI"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_ESC": {
+    "calls": [
+      "AP_BattMonitor_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_FuelFlow": {
+    "calls": [
+      "GCS",
+      "AP_BattMonitor_Analog",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT"
+    ]
+  },
+  "AP_BattMonitor_FuelLevel_Analog": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_FuelLevel_PWM": {
+    "calls": [
+      "AP_HAL::PWMSource",
+      "AP_BattMonitor_Analog",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_BattMonitor_Generator_Elec": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Generator"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_INA2XX": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_HAL::Device",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_SMBus_SUI": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_Scripting": {
+    "calls": [
+      "AP_BattMonitor_Backend"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_Sum": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Param",
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_BattMonitor_Synthetic_Current": {
+    "calls": [
+      "AP_BattMonitor_Backend",
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "CANSensor": {
+    "calls": [
+      "AP",
+      "AP_HAL",
+      "ChibiOS::BinarySemaphore",
+      "AP_CANManager",
+      "MultiCAN::MultiCANLinkedList"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "VER",
+      "MULT"
+    ]
+  },
+  "MultiCAN::MultiCANLinkedList": {
+    "calls": [
+      "AP_BoardConfig",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MULT"
+    ]
+  },
+  "MultiCAN": {
+    "calls": [
+      "CANSensor",
+      "AP_BoardConfig",
+      "ChibiOS::BinarySemaphore",
+      "MultiCAN::MultiCANLinkedList",
+      "ChibiOS::Semaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MULT"
+    ]
+  },
+  "AP_Compass_AK09916": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_Compass_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MODE"
+    ]
+  },
+  "AP_Compass_BMM150": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_DroneCAN": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_Compass_Backend",
+      "AP_BoardConfig",
+      "WithSemaphore",
+      "AP_CANManager",
+      "Canard::HandlerList",
+      "ChibiOS::Semaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAG"
+    ]
+  },
+  "AP_Compass_ExternalAHRS": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_HMC5843": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_Compass_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "RATE"
+    ]
+  },
+  "AP_Compass_IST8308": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_Compass_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_Compass_IST8310": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_Compass_Backend"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_Compass_LIS3MDL": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_MMC3416": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_MSP": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_QMC5883L": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_QMC5883P": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Compass_RM3100": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "CompassLearn": {
+    "calls": [
+      "Compass",
+      "AP_AHRS"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_InertialSensor_ADIS1647x": {
+    "calls": [
+      "AP_HAL::Device",
+      "AP_InertialSensor_Backend",
+      "AP_InertialSensor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_InertialSensor_BMI088": {
+    "calls": [
+      "AP_InertialSensor_Backend",
+      "AP_HAL::Device",
+      "AP_InertialSensor",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_InertialSensor_ExternalAHRS": {
+    "calls": [
+      "AP",
+      "AP_ExternalAHRS",
+      "AP_InertialSensor_Backend",
+      "AP_HAL",
+      "AP_InertialSensor",
+      "AP_HAL::Device"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "IMU"
+    ]
+  },
+  "AP_InertialSensor_Invensensev2": {
+    "calls": [
+      "AP_InertialSensor_Backend",
+      "WithSemaphore",
+      "LowPassFilter",
+      "LowPassFilter2p",
+      "AuxiliaryBus",
+      "AP_HAL::Device"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL",
+      "IMU"
+    ]
+  },
+  "AP_Invensensev2_AuxiliaryBus": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Invensensev2_AuxiliaryBusSlave": {
+    "calls": [
+      "AP_HAL::Device"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_InertialSensor_Invensensev3": {
+    "calls": [
+      "AP_InertialSensor_Backend",
+      "WithSemaphore",
+      "AP_HAL",
+      "AP_InertialSensor",
+      "LowPassFilter2p",
+      "AP_HAL::Device"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV",
+      "PL",
+      "IMU"
+    ]
+  },
+  "AP_InertialSensor_TCal": {
+    "calls": [
+      "AP_InertialSensor_TCal::Learn"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_InertialSensor_TCal::Learn": {
+    "calls": [
+      "AP",
+      "AP_ParamV",
+      "AP_Logger",
+      "AP_ParamT",
+      "AP_HAL",
+      "LowPassFilter2p",
+      "PolyFit",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "SCurve": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL_Baro": {
+    "calls": [
+      "AP_Baro"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_DAL_RangeFinder": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_NavEKF_Source": {
+    "calls": [
+      "AP",
+      "AP_DAL_RangeFinder",
+      "AP_Param",
+      "AP_HAL::Util"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "GPS",
+      "POS"
+    ]
+  },
+  "EKFGSF_yaw": {
+    "calls": [
+      "AP_Logger"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "MMLPlayer": {
+    "calls": [
+      "AP_DroneCAN"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RangeFinder_DroneCAN": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "MissionItemProtocol": {
+    "calls": [
+      "AP",
+      "AP_Mission",
+      "AP_HAL",
+      "GCS_MAVLINK",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAV",
+      "PL"
+    ]
+  },
+  "MissionItemProtocol_Fence": {
+    "calls": [
+      "AP",
+      "GCS_MAVLINK",
+      "AC_PolyFence_loader",
+      "AC_Fence",
+      "GCS",
+      "AP_InternalError"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "MissionItemProtocol_Rally": {
+    "calls": [
+      "AP",
+      "AP_Logger",
+      "AP_Rally"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "MissionItemProtocol_Waypoints": {
+    "calls": [
+      "AP",
+      "GCS_MAVLINK",
+      "AP_Logger",
+      "AP_Mission"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_ICEngine": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Frsky_D": {
+    "calls": [
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Frsky_MAVliteMsgHandler": {
+    "calls": [
+      "AP",
+      "AP_Airspeed",
+      "AP_Param",
+      "AP_Vehicle",
+      "AP_Baro",
+      "AP_Frsky_MAVlite_Message",
+      "AC_Fence",
+      "GCS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "BARO",
+      "PL"
+    ]
+  },
+  "AP_Frsky_SPort": {
+    "calls": [
+      "AP_BattMonitor"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Relay_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_RAMTRON": {
+    "calls": [
+      "AP_HAL::Device",
+      "WithSemaphore"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "EV"
+    ]
+  },
+  "AP_RCProtocol_DroneCAN": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_Proximity_DroneCAN": {
+    "calls": [
+      "AP_BoardConfig"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OADijkstra": {
+    "calls": [
+      "AP_Logger",
+      "AC_Fence",
+      "AC_PolyFence_loader"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_ADSB_Sagetech": {
+    "calls": [
+      "AP",
+      "AP_SerialManager",
+      "AP_ADSB",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MODE"
+    ]
+  },
+  "AP_ADSB_uAvionix_MAVLink": {
+    "calls": [
+      "GCS_MAVLINK",
+      "AP_ADSB::Loc",
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "VER"
+    ]
+  },
+  "AC_PID_2D": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PID_Basic": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_P_1D": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_P_2D": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_TemperatureSensor_Params": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AC_PrecLand_Companion": {
+    "calls": [
+      "AP_HAL"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "PL"
+    ]
+  },
+  "AP_Winch_Backend": {
+    "calls": [
+      "RC_Channel"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "AP_OSD_Setting": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::I2CDevice": {
+    "calls": [
+      "ChibiOS::Shared_DMA"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::I2CBus": {
+    "calls": [
+      "ChibiOS::Shared_DMA"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::SPIDevice": {
+    "calls": [
+      "ChibiOS::Shared_DMA"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::SPIBus": {
+    "calls": [
+      "ChibiOS::Shared_DMA"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "ChibiOS::Util": {
+    "calls": [
+      "AP",
+      "AP_Param",
+      "AP_Logger",
+      "AP_HAL",
+      "AP_HAL::Util",
+      "ExpandingString",
+      "AP_InertialSensor",
+      "ExpectDelay",
+      "GCS",
+      "AP_ROMFS"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "ATT",
+      "PARM",
+      "ARM",
+      "PL"
+    ]
+  },
+  "ChibiOS::Shared_DMA": {
+    "calls": [
+      "ExpandingString"
+    ],
+    "has_logging": true,
+    "log_types": [
+      "MAV"
+    ]
+  },
+  "ChibiOS::GPIO": {
+    "calls": [
+      "AP_IOMCU"
+    ],
+    "has_logging": false,
+    "log_types": []
+  },
+  "Parameter": {
+    "calls": [
+      "AP_Param"
+    ],
+    "has_logging": false,
+    "log_types": []
+  }
+}

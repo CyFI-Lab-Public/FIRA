@@ -1,0 +1,1486 @@
+[
+  {
+    "class_name": "mappy_dot",
+    "pub_args": [
+      "distance_sensor"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "mb12_xx",
+    "pub_args": [
+      "distance_sensor"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "heater",
+    "pub_args": [
+      "heater_status"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "sensor_accel"
+    ]
+  },
+  {
+    "class_name": "vector_nav",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "led_controller",
+    "pub_args": [],
+    "sub_args": [
+      "led_control",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "o_s_datxxxx",
+    "pub_args": [],
+    "sub_args": [
+      "battery",
+      "local_position"
+    ]
+  },
+  {
+    "class_name": "msp_osd",
+    "pub_args": [],
+    "sub_args": [
+      "battery_status",
+      "home_position",
+      "log_message",
+      "parameter_update",
+      "vehicle_attitude",
+      "vehicle_gps_position",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "battery",
+    "pub_args": [
+      "battery_status"
+    ],
+    "sub_args": [
+      "vehicle_status",
+      "vehicle_thrust_setpoint"
+    ]
+  },
+  {
+    "class_name": "ina226",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "ina228",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "ina238",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "crsf_rc",
+    "pub_args": [
+      "input_rc"
+    ],
+    "sub_args": [
+      "battery_status",
+      "vehicle_attitude",
+      "vehicle_gps_position",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "rc_input",
+    "pub_args": [
+      "to_input_rc"
+    ],
+    "sub_args": [
+      "adc_report",
+      "baseclass",
+      "parameter_update",
+      "vehicle_command",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "uavcan_rg_b_controller",
+    "pub_args": [],
+    "sub_args": [
+      "armed"
+    ]
+  },
+  {
+    "class_name": "uavcan_node",
+    "pub_args": [
+      "command_ack",
+      "esc_controller",
+      "param_response"
+    ],
+    "sub_args": [
+      "arming_status_controller",
+      "param_request",
+      "parameter_update",
+      "safety_state_controller",
+      "vcommand"
+    ]
+  },
+  {
+    "class_name": "airspeed_module",
+    "pub_args": [
+      "airspeed_validated"
+    ],
+    "sub_args": [
+      "airspeed_subs",
+      "estimator_selector_status",
+      "estimator_status",
+      "parameter_update",
+      "position_setpoint",
+      "vehicle_acceleration",
+      "vehicle_air_data",
+      "vehicle_attitude",
+      "vehicle_land_detected",
+      "vehicle_local_position",
+      "vehicle_status",
+      "vtol_vehicle_status"
+    ]
+  },
+  {
+    "class_name": "battery_status",
+    "pub_args": [],
+    "sub_args": [
+      "adc_report",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "camera_feedback",
+    "pub_args": [
+      "capture"
+    ],
+    "sub_args": [
+      "att",
+      "gimbal",
+      "gpos",
+      "trigger"
+    ]
+  },
+  {
+    "class_name": "failure_detector",
+    "pub_args": [
+      "failure_injector"
+    ],
+    "sub_args": [
+      "actuator_motors",
+      "esc_status",
+      "failure_injector",
+      "pwm_input",
+      "sensor_selection",
+      "vehicle_attitude",
+      "vehicle_imu_status"
+    ]
+  },
+  {
+    "class_name": "health_and_arming_checks",
+    "pub_args": [
+      "failsafe_flags",
+      "health_report"
+    ],
+    "sub_args": [
+      "airspeed_checks",
+      "cpu_resource_checks",
+      "esc_checks",
+      "geofence_checks",
+      "home_position_checks",
+      "imu_consistency_checks",
+      "manual_control_checks",
+      "mission_checks",
+      "power_checks",
+      "rc_and_data_link_checks",
+      "system_checks",
+      "vtol_checks",
+      "wind_checks"
+    ]
+  },
+  {
+    "class_name": "commander",
+    "pub_args": [
+      "actuator_armed",
+      "actuator_test",
+      "failure_detector_status",
+      "home_position",
+      "vehicle_command_ack",
+      "vehicle_control_mode",
+      "vehicle_status"
+    ],
+    "sub_args": [
+      "action_request",
+      "cpuload",
+      "home_position",
+      "iridiumsbd_status",
+      "manual_control_setpoint",
+      "offboard_control_mode",
+      "parameter_update",
+      "system_power",
+      "vehicle_command",
+      "vehicle_land_detected",
+      "vtol_vehicle_status"
+    ]
+  },
+  {
+    "class_name": "esc_battery",
+    "pub_args": [],
+    "sub_args": [
+      "esc_status",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "events::send_event",
+    "pub_args": [],
+    "sub_args": [
+      "baseclass",
+      "vehicle_command"
+    ]
+  },
+  {
+    "class_name": "fixedwing_attitude_control",
+    "pub_args": [
+      "attitude_setpoint",
+      "landing_gear_wheel",
+      "rate_setpoint"
+    ],
+    "sub_args": [
+      "airspeed_validated",
+      "att",
+      "att_setpoint",
+      "autotune_attitude_control_status",
+      "local_pos",
+      "manual_control_setpoint",
+      "parameter_update",
+      "vehicle_control_mode",
+      "vehicle_land_detected",
+      "vehicle_rates",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "fixedwing_position_control",
+    "pub_args": [
+      "attitude_setpoint",
+      "flaps_setpoint",
+      "landing_gear",
+      "launch_detection_status",
+      "local_position_setpoint",
+      "npfg_status",
+      "orbit_status",
+      "pos_control_landing_status",
+      "pos_control_status",
+      "spoilers_setpoint",
+      "tecs_status"
+    ],
+    "sub_args": [
+      "airspeed_validated",
+      "control_mode",
+      "global_pos",
+      "local_pos",
+      "manual_control_setpoint",
+      "parameter_update",
+      "position_setpoint_triplet",
+      "trajectory_setpoint",
+      "vehicle_air_data",
+      "vehicle_angular_velocity",
+      "vehicle_attitude",
+      "vehicle_command",
+      "vehicle_land_detected",
+      "vehicle_status",
+      "wind"
+    ]
+  },
+  {
+    "class_name": "fixedwing_rate_control",
+    "pub_args": [
+      "actuator_controls_status",
+      "flaps_setpoint",
+      "rate_control_status",
+      "rate_setpoint",
+      "spoilers_setpoint",
+      "vehicle_thrust_setpoint",
+      "vehicle_torque_setpoint"
+    ],
+    "sub_args": [
+      "airspeed_validated",
+      "battery_status",
+      "control_allocator_status_subs",
+      "manual_control_setpoint",
+      "parameter_update",
+      "rates_setpoint",
+      "vehicle_angular_velocity",
+      "vehicle_control_mode",
+      "vehicle_land_detected",
+      "vehicle_rates",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "gyro_calibration",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "land_detector",
+    "pub_args": [
+      "vehicle_land_detected"
+    ],
+    "sub_args": [
+      "actuator_armed",
+      "airspeed_validated",
+      "hover_thrust_estimate",
+      "launch_detection_status",
+      "parameter_update",
+      "sensor_selection",
+      "takeoff_status",
+      "trajectory_setpoint",
+      "vehicle_acceleration",
+      "vehicle_angular_velocity",
+      "vehicle_control_mode",
+      "vehicle_imu_status",
+      "vehicle_local_position",
+      "vehicle_status",
+      "vehicle_thrust_setpoint"
+    ]
+  },
+  {
+    "class_name": "load_mon::load_mon",
+    "pub_args": [
+      "cpuload",
+      "task_stack_info"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "mag_bias_estimator::mag_bias_estimator",
+    "pub_args": [
+      "magnetometer_bias_estimate"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_angular_velocity"
+    ]
+  },
+  {
+    "class_name": "manual_control",
+    "pub_args": [
+      "action_request",
+      "landing_gear",
+      "manual_control_setpoint"
+    ],
+    "sub_args": [
+      "manual_control_switches",
+      "parameter_update",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "mavlink",
+    "pub_args": [
+      "mavlink_timesync",
+      "mission_manager",
+      "parameters_manager",
+      "ulog_stream_ack"
+    ],
+    "sub_args": [
+      "act",
+      "act_output",
+      "acturator_armed",
+      "air_data",
+      "airspeed",
+      "airspeed_validated",
+      "angular_velocity",
+      "armed",
+      "att",
+      "att_rates_setpoint",
+      "att_setpoint",
+      "attitude_setpoint",
+      "camera_status",
+      "camera_trigger",
+      "capture",
+      "collision",
+      "control_mode",
+      "cpuload",
+      "debug",
+      "debug_array",
+      "debug_key_value",
+      "debug_value",
+      "differential_pressure",
+      "esc_status",
+      "estimator_selector_status",
+      "estimator_sensor_bias",
+      "estimator_status",
+      "failsafe_flags",
+      "geofence",
+      "gimbal_device_attitude_status",
+      "gimbal_device_set_attitude",
+      "gimbal_manager_information",
+      "gimbal_manager_status",
+      "global_pos",
+      "gpos",
+      "gps",
+      "gps_inject_data",
+      "health_report",
+      "home",
+      "home_position",
+      "input_rc",
+      "internal_combustion_engine_status",
+      "land_detected",
+      "landed",
+      "landing_target",
+      "local_pos",
+      "lpos",
+      "lposition_setpoint",
+      "magnetometer",
+      "manual_control_setpoint",
+      "manual_control_switches",
+      "mavlink_log",
+      "mission_manager",
+      "mission_result",
+      "mount_orientation",
+      "obstacle_distance_fused",
+      "orbit_status_subs",
+      "parameter_update",
+      "parameters_manager",
+      "pos_control_status",
+      "position_controller_status",
+      "position_setpoint",
+      "position_setpoint_triplet",
+      "rtl_estimate",
+      "satellite_info",
+      "sensor_baro",
+      "sensor_gps",
+      "sensor_mag",
+      "sensor_selection",
+      "status",
+      "tecs_status",
+      "transponder_report",
+      "vehicle_air_data",
+      "vehicle_command",
+      "vehicle_control_mode",
+      "vehicle_global_position",
+      "vehicle_gps_position",
+      "vehicle_imu",
+      "vehicle_imu_status",
+      "vehicle_imu_status_subs",
+      "vehicle_imu_subs",
+      "vehicle_land_detected",
+      "vehicle_local_position",
+      "vehicle_odometry",
+      "vehicle_optical_flow",
+      "vehicle_status",
+      "vehicle_thrust_setpoint",
+      "wind"
+    ]
+  },
+  {
+    "class_name": "multicopter_position_control",
+    "pub_args": [
+      "local_position_setpoint",
+      "takeoff_status",
+      "vehicle_attitude_setpoint"
+    ],
+    "sub_args": [
+      "hover_thrust_estimate",
+      "local_pos",
+      "parameter_update",
+      "trajectory_setpoint",
+      "vehicle_constraints",
+      "vehicle_control_mode",
+      "vehicle_land_detected"
+    ]
+  },
+  {
+    "class_name": "mission",
+    "pub_args": [
+      "navigator_mission_item"
+    ],
+    "sub_args": [
+      "execution_mode_changed"
+    ]
+  },
+  {
+    "class_name": "rtl",
+    "pub_args": [
+      "rtl_time_estimate"
+    ],
+    "sub_args": [
+      "wind"
+    ]
+  },
+  {
+    "class_name": "navigator",
+    "pub_args": [
+      "geofence_result",
+      "mission_result",
+      "mode_completed",
+      "position_setpoint_triplet",
+      "vehicle_command",
+      "vehicle_command_ack",
+      "vehicle_roi"
+    ],
+    "sub_args": [
+      "global_pos",
+      "gps_pos",
+      "home_pos",
+      "land_detected",
+      "local_pos",
+      "mission",
+      "parameter_update",
+      "pos_control_landing_status",
+      "position_controller_status",
+      "traffic",
+      "vehicle_command",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "feasibility_checker",
+    "pub_args": [],
+    "sub_args": [
+      "home_pos",
+      "land_detector",
+      "status",
+      "vehicle_global_position"
+    ]
+  },
+  {
+    "class_name": "geofence",
+    "pub_args": [],
+    "sub_args": [
+      "vehicle_air_data"
+    ]
+  },
+  {
+    "class_name": "payload_deliverer",
+    "pub_args": [
+      "gripper",
+      "param_gripper_enable",
+      "vehicle_command_ack"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_command"
+    ]
+  },
+  {
+    "class_name": "rc_update",
+    "pub_args": [
+      "manual_control_input",
+      "manual_control_switches",
+      "rc_channels"
+    ],
+    "sub_args": [
+      "input_rc",
+      "parameter_update",
+      "rc_parameter_map"
+    ]
+  },
+  {
+    "class_name": "rover_position_control",
+    "pub_args": [
+      "attitude_setpoint",
+      "pos_control_status",
+      "vehicle_thrust_setpoint",
+      "vehicle_torque_setpoint"
+    ],
+    "sub_args": [
+      "att",
+      "att_setpoint",
+      "control_mode",
+      "global_pos",
+      "local_pos",
+      "manual_control_setpoint",
+      "parameter_update",
+      "position_setpoint_triplet",
+      "trajectory_setpoint",
+      "vehicle_acceleration",
+      "vehicle_angular_velocity"
+    ]
+  },
+  {
+    "class_name": "sensors::voted_sensors_update",
+    "pub_args": [
+      "sensor_selection",
+      "sensors_status_imu"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "sensors",
+    "pub_args": [],
+    "sub_args": [
+      "vcontrol_mode",
+      "vehicle_air_data"
+    ]
+  },
+  {
+    "class_name": "sensor_baro_sim",
+    "pub_args": [
+      "sensor_baro"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_global_position"
+    ]
+  },
+  {
+    "class_name": "sensor_gps_sim",
+    "pub_args": [
+      "sensor_gps"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_global_position",
+      "vehicle_local_position"
+    ]
+  },
+  {
+    "class_name": "sensor_mag_sim",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_attitude",
+      "vehicle_global_position"
+    ]
+  },
+  {
+    "class_name": "temperature_compensation::temperature_compensation_module",
+    "pub_args": [
+      "sensor_correction"
+    ],
+    "sub_args": [
+      "vehicle_command"
+    ]
+  },
+  {
+    "class_name": "vtol_attitude_control",
+    "pub_args": [
+      "flaps_setpoint",
+      "spoilers_setpoint",
+      "vehicle_attitude_setpoint",
+      "vehicle_thrust_setpoint",
+      "vehicle_torque_setpoint",
+      "vtol_vehicle_status"
+    ],
+    "sub_args": [
+      "action_request",
+      "airspeed_validated",
+      "fw_virtual_att_setpoint",
+      "home_position",
+      "land_detected",
+      "local_pos",
+      "local_position_setpoint",
+      "mc_virtual_att_setpoint",
+      "parameter_update",
+      "position_setpoint_triplet",
+      "tecs_status",
+      "vehicle_air_data",
+      "vehicle_attitude",
+      "vehicle_command",
+      "vehicle_control_mode",
+      "vehicle_status",
+      "vehicle_thrust_setpoint_virtual_fw",
+      "vehicle_thrust_setpoint_virtual_mc",
+      "vehicle_torque_setpoint_virtual_fw",
+      "vehicle_torque_setpoint_virtual_mc"
+    ]
+  },
+  {
+    "class_name": "tiltrotor",
+    "pub_args": [
+      "tiltrotor_extra_controls"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "system_checks",
+    "pub_args": [],
+    "sub_args": [
+      "actuator_armed"
+    ]
+  },
+  {
+    "class_name": "imu_consistency_checks",
+    "pub_args": [],
+    "sub_args": [
+      "sensors_status_imu"
+    ]
+  },
+  {
+    "class_name": "airspeed_checks",
+    "pub_args": [],
+    "sub_args": [
+      "airspeed_validated"
+    ]
+  },
+  {
+    "class_name": "esc_checks",
+    "pub_args": [],
+    "sub_args": [
+      "esc_status"
+    ]
+  },
+  {
+    "class_name": "power_checks",
+    "pub_args": [],
+    "sub_args": [
+      "system_power"
+    ]
+  },
+  {
+    "class_name": "manual_control_checks",
+    "pub_args": [],
+    "sub_args": [
+      "manual_control_switches"
+    ]
+  },
+  {
+    "class_name": "cpu_resource_checks",
+    "pub_args": [],
+    "sub_args": [
+      "cpuload"
+    ]
+  },
+  {
+    "class_name": "wind_checks",
+    "pub_args": [],
+    "sub_args": [
+      "wind"
+    ]
+  },
+  {
+    "class_name": "geofence_checks",
+    "pub_args": [],
+    "sub_args": [
+      "geofence_result"
+    ]
+  },
+  {
+    "class_name": "home_position_checks",
+    "pub_args": [],
+    "sub_args": [
+      "home_position"
+    ]
+  },
+  {
+    "class_name": "mission_checks",
+    "pub_args": [],
+    "sub_args": [
+      "mission_result"
+    ]
+  },
+  {
+    "class_name": "rc_and_data_link_checks",
+    "pub_args": [],
+    "sub_args": [
+      "manual_control_setpoint"
+    ]
+  },
+  {
+    "class_name": "vtol_checks",
+    "pub_args": [],
+    "sub_args": [
+      "vtol_vehicle_status"
+    ]
+  },
+  {
+    "class_name": "offboard_checks",
+    "pub_args": [],
+    "sub_args": [
+      "offboard_control_mode"
+    ]
+  },
+  {
+    "class_name": "sticks",
+    "pub_args": [],
+    "sub_args": [
+      "failsafe_flags",
+      "manual_control_setpoint"
+    ]
+  },
+  {
+    "class_name": "weather_vane",
+    "pub_args": [],
+    "sub_args": [
+      "vehicle_attitude_setpoint",
+      "vehicle_control_mode",
+      "vehicle_local_position",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "stick_acceleration_x_y",
+    "pub_args": [],
+    "sub_args": [
+      "takeoff_status"
+    ]
+  },
+  {
+    "class_name": "collision_prevention",
+    "pub_args": [
+      "constraints",
+      "obstacle_distance",
+      "vehicle_command"
+    ],
+    "sub_args": [
+      "obstacle_distance",
+      "vehicle_attitude"
+    ]
+  },
+  {
+    "class_name": "obstacle_avoidance",
+    "pub_args": [
+      "pos_control_status",
+      "vehicle_command"
+    ],
+    "sub_args": [
+      "vehicle_status",
+      "vehicle_trajectory_bezier",
+      "vehicle_trajectory_waypoint"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_air_data",
+    "pub_args": [
+      "sensors_status_baro",
+      "vehicle_air_data"
+    ],
+    "sub_args": [
+      "differential_pressure",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_gp_s_position",
+    "pub_args": [
+      "vehicle_gps_position"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "sensor_gps"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_magnetometer",
+    "pub_args": [
+      "sensor_preflight_mag",
+      "sensors_status_mag"
+    ],
+    "sub_args": [
+      "battery_status",
+      "magnetometer_bias_estimate",
+      "parameter_update",
+      "vehicle_thrust_setpoint"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_optical_flow",
+    "pub_args": [
+      "vehicle_optical_flow",
+      "vehicle_optical_flow_vel"
+    ],
+    "sub_args": [
+      "distance_sensor_subs",
+      "gyro_calibration",
+      "params",
+      "sensor_flow",
+      "sensor_selection"
+    ]
+  },
+  {
+    "class_name": "ads1115",
+    "pub_args": [
+      "to_adc_report"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "adc",
+    "pub_args": [
+      "to_adc_report",
+      "to_system_power"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "bmp388",
+    "pub_args": [
+      "sensor_baro"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "ms5611",
+    "pub_args": [
+      "sensor_baro"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "batt_smbus",
+    "pub_args": [
+      "batt"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "camera_capture",
+    "pub_args": [
+      "command_ack",
+      "trigger"
+    ],
+    "sub_args": [
+      "command"
+    ]
+  },
+  {
+    "class_name": "camera_trigger",
+    "pub_args": [],
+    "sub_args": [
+      "command",
+      "lpos",
+      "pps_capture"
+    ]
+  },
+  {
+    "class_name": "ms4525_do",
+    "pub_args": [
+      "differential_pressure"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "ms5525_dso",
+    "pub_args": [
+      "differential_pressure"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "sdp3_x",
+    "pub_args": [
+      "differential_pressure"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "lidar_lite_pw_m",
+    "pub_args": [],
+    "sub_args": [
+      "sub_pwm_input"
+    ]
+  },
+  {
+    "class_name": "d_shot",
+    "pub_args": [
+      "baseclass",
+      "command_ack"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_command"
+    ]
+  },
+  {
+    "class_name": "gps",
+    "pub_args": [
+      "dump_communication",
+      "gps_inject_data",
+      "sensor_gnss_relative"
+    ],
+    "sub_args": [
+      "orb_inject_data"
+    ]
+  },
+  {
+    "class_name": "adis16448",
+    "pub_args": [
+      "sensor_baro"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "irlock",
+    "pub_args": [
+      "irlock_report"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "paa3905",
+    "pub_args": [
+      "sensor_optical_flow"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "paw3902",
+    "pub_args": [
+      "sensor_optical_flow"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "pmw3901",
+    "pub_args": [
+      "sensor_optical_flow"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "thoneflow",
+    "pub_args": [
+      "sensor_optical_flow"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "pw_m_out",
+    "pub_args": [],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "px4_io",
+    "pub_args": [
+      "button_publisher",
+      "px4io_status",
+      "to_input_rc"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "t_actuator_armed",
+      "t_vehicle_command",
+      "t_vehicle_status"
+    ]
+  },
+  {
+    "class_name": "safety_button",
+    "pub_args": [
+      "button_publisher"
+    ],
+    "sub_args": [
+      "armed"
+    ]
+  },
+  {
+    "class_name": "smbu_s_sb_s_base_class<batmon>",
+    "pub_args": [
+      "batt"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "px4::bst::bs_t",
+    "pub_args": [],
+    "sub_args": [
+      "attitude",
+      "gps"
+    ]
+  },
+  {
+    "class_name": "tone_alarm",
+    "pub_args": [],
+    "sub_args": [
+      "tune_control"
+    ]
+  },
+  {
+    "class_name": "uavcan_gnss_bridge",
+    "pub_args": [],
+    "sub_args": [
+      "orb_inject_data"
+    ]
+  },
+  {
+    "class_name": "uavcan_safety_button_bridge",
+    "pub_args": [
+      "button_publisher"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "estimator_checks",
+    "pub_args": [],
+    "sub_args": [
+      "estimator_selector_status",
+      "estimator_sensor_bias",
+      "estimator_status",
+      "estimator_status_flags",
+      "vehicle_angular_velocity",
+      "vehicle_attitude",
+      "vehicle_global_position",
+      "vehicle_gps_position",
+      "vehicle_local_position"
+    ]
+  },
+  {
+    "class_name": "control_allocator",
+    "pub_args": [
+      "actuator_motors",
+      "actuator_servos",
+      "actuator_servos_trim"
+    ],
+    "sub_args": [
+      "failure_detector_status",
+      "parameter_update",
+      "vehicle_status",
+      "vehicle_torque_setpoint"
+    ]
+  },
+  {
+    "class_name": "ekf2",
+    "pub_args": [
+      "attitude",
+      "ekf2_timestamps",
+      "estimator_aid_src_airspeed",
+      "estimator_aid_src_aux_vel",
+      "estimator_aid_src_baro_hgt",
+      "estimator_aid_src_ev_hgt",
+      "estimator_aid_src_ev_pos",
+      "estimator_aid_src_ev_vel",
+      "estimator_aid_src_ev_yaw",
+      "estimator_aid_src_fake_hgt",
+      "estimator_aid_src_fake_pos",
+      "estimator_aid_src_gnss_hgt",
+      "estimator_aid_src_gnss_pos",
+      "estimator_aid_src_gnss_vel",
+      "estimator_aid_src_gnss_yaw",
+      "estimator_aid_src_gravity",
+      "estimator_aid_src_mag",
+      "estimator_aid_src_mag_heading",
+      "estimator_aid_src_optical_flow",
+      "estimator_aid_src_rng_hgt",
+      "estimator_aid_src_sideslip",
+      "estimator_aid_src_terrain_optical_flow",
+      "estimator_baro_bias",
+      "estimator_ev_pos_bias",
+      "estimator_event_flags",
+      "estimator_gnss_hgt_bias",
+      "estimator_gps_status",
+      "estimator_innovation_test_ratios",
+      "estimator_innovation_variances",
+      "estimator_innovations",
+      "estimator_optical_flow_vel",
+      "estimator_rng_hgt_bias",
+      "estimator_sensor_bias",
+      "estimator_states",
+      "estimator_status",
+      "estimator_status_flags",
+      "global_position",
+      "local_position",
+      "odometry",
+      "wind",
+      "yaw_est"
+    ],
+    "sub_args": [
+      "airdata",
+      "airspeed",
+      "airspeed_validated",
+      "ev_odom",
+      "landing_target_pose",
+      "magnetometer",
+      "parameter_update",
+      "sensor_selection",
+      "status",
+      "vehicle_command",
+      "vehicle_gps_position",
+      "vehicle_land_detected",
+      "vehicle_optical_flow"
+    ]
+  },
+  {
+    "class_name": "ek_f2_selector",
+    "pub_args": [
+      "estimator_selector_status",
+      "sensor_selection",
+      "vehicle_attitude",
+      "vehicle_global_position",
+      "vehicle_local_position",
+      "vehicle_odometry",
+      "wind"
+    ],
+    "sub_args": []
+  },
+  {
+    "class_name": "fw_autotune_attitude_control",
+    "pub_args": [
+      "autotune_attitude_control_status"
+    ],
+    "sub_args": [
+      "actuator_controls_status",
+      "manual_control_setpoint",
+      "vehicle_angular_velocity"
+    ]
+  },
+  {
+    "class_name": "landing_target_estimator::landing_target_estimator",
+    "pub_args": [
+      "targetInnovationsPub"
+    ],
+    "sub_args": [
+      "attitudeSub",
+      "irlockReportSub",
+      "parameter_update",
+      "vehicleLocalPositionSub",
+      "vehicle_acceleration"
+    ]
+  },
+  {
+    "class_name": "logger",
+    "pub_args": [
+      "ulog_stream"
+    ],
+    "sub_args": [
+      "event_subscription",
+      "log_message",
+      "logger_status",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "multicopter_attitude_control",
+    "pub_args": [
+      "vehicle_attitude_setpoint",
+      "vehicle_rates_setpoint"
+    ],
+    "sub_args": [
+      "autotune_attitude_control_status",
+      "manual_control_setpoint",
+      "parameter_update",
+      "vehicle_attitude_setpoint",
+      "vehicle_control_mode",
+      "vehicle_local_position",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "mc_autotune_attitude_control",
+    "pub_args": [
+      "autotune_attitude_control_status"
+    ],
+    "sub_args": [
+      "actuator_controls_status",
+      "manual_control_setpoint",
+      "vehicle_angular_velocity"
+    ]
+  },
+  {
+    "class_name": "multicopter_hover_thrust_estimator",
+    "pub_args": [
+      "hover_thrust_ekf"
+    ],
+    "sub_args": [
+      "parameter_update",
+      "vehicle_land_detected",
+      "vehicle_local_position_setpoint",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "multicopter_rate_control",
+    "pub_args": [
+      "actuator_controls_status",
+      "controller_status",
+      "vehicle_rates_setpoint",
+      "vehicle_thrust_setpoint",
+      "vehicle_torque_setpoint"
+    ],
+    "sub_args": [
+      "battery_status",
+      "control_allocator_status",
+      "manual_control_setpoint",
+      "parameter_update",
+      "vehicle_control_mode",
+      "vehicle_land_detected",
+      "vehicle_rates_setpoint",
+      "vehicle_status"
+    ]
+  },
+  {
+    "class_name": "pw_m_sim",
+    "pub_args": [
+      "actuator_outputs_sim"
+    ],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "sih",
+    "pub_args": [
+      "airspeed",
+      "angular_velocity_ground_truth",
+      "attitude_ground_truth",
+      "distance_snsr",
+      "global_position_ground_truth",
+      "local_position_ground_truth"
+    ],
+    "sub_args": [
+      "actuator_out",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "temperature_calibration_accel",
+    "pub_args": [],
+    "sub_args": [
+      "baseclass"
+    ]
+  },
+  {
+    "class_name": "temperature_calibration_baro",
+    "pub_args": [],
+    "sub_args": [
+      "baseclass"
+    ]
+  },
+  {
+    "class_name": "uxrcedds_client",
+    "pub_args": [
+      "agent_ip",
+      "baseclass",
+      "comm",
+      "connected",
+      "last_payload_tx_rate",
+      "localhost_only",
+      "port",
+      "subs",
+      "timesync",
+      "transport_serial"
+    ],
+    "sub_args": [
+      "agent_ip",
+      "baseclass",
+      "last_payload_tx_rate",
+      "param_xrce_dds_dom_id",
+      "port",
+      "timesync",
+      "transport_serial"
+    ]
+  },
+  {
+    "class_name": "target_estimator",
+    "pub_args": [
+      "follow_target_estimator"
+    ],
+    "sub_args": [
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_im_u",
+    "pub_args": [
+      "vehicle_imu",
+      "vehicle_imu_status"
+    ],
+    "sub_args": [
+      "accel_calibration",
+      "gyro_calibration",
+      "parameter_update",
+      "vehicle_control_mode"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_acceleration",
+    "pub_args": [
+      "vehicle_acceleration"
+    ],
+    "sub_args": [
+      "calibration",
+      "estimator_selector_status",
+      "estimator_sensor_bias",
+      "parameter_update"
+    ]
+  },
+  {
+    "class_name": "sensors::vehicle_angular_velocity",
+    "pub_args": [
+      "vehicle_angular_velocity"
+    ],
+    "sub_args": [
+      "calibration",
+      "esc_status",
+      "estimator_selector_status",
+      "estimator_sensor_bias",
+      "parameter_update",
+      "sensor_gyro_fft"
+    ]
+  },
+  {
+    "class_name": "function_manual_r_c",
+    "pub_args": [],
+    "sub_args": [
+      "topic"
+    ]
+  },
+  {
+    "class_name": "function_landing_gear_wheel",
+    "pub_args": [],
+    "sub_args": [
+      "topic"
+    ]
+  },
+  {
+    "class_name": "function_landing_gear",
+    "pub_args": [],
+    "sub_args": [
+      "topic"
+    ]
+  },
+  {
+    "class_name": "function_gripper",
+    "pub_args": [],
+    "sub_args": [
+      "gripper"
+    ]
+  },
+  {
+    "class_name": "function_gimbal",
+    "pub_args": [],
+    "sub_args": [
+      "topic"
+    ]
+  },
+  {
+    "class_name": "function_actuator_set",
+    "pub_args": [],
+    "sub_args": [
+      "topic"
+    ]
+  },
+  {
+    "class_name": "mixing_output",
+    "pub_args": [
+      "outputs"
+    ],
+    "sub_args": [
+      "actuator_test",
+      "armed"
+    ]
+  }
+]
